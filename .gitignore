@@ -1,0 +1,28 @@
+# Data: never committed
+data/*
+!data/README.md
+*.zip
+
+# Trained artifacts: regenerate with `python -m vehicle_type.train`
+models/*
+!models/.gitkeep
+quick/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local settings
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

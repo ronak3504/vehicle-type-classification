@@ -1,0 +1,234 @@
+{
+  "trained_at": "2026-12-25T05:20:06+00:00",
+  "sklearn_version": "1.10.0",
+  "data_sha256": "1686d8bd51b6f3c83468a3ec82cbca27e1e12b2d93bb32af75158eb8bd7bd2d2",
+  "metrics": {
+    "model": "logistic_regression",
+    "best_params": "{'clf__alpha': 30.0}",
+    "rows": 7500,
+    "holdout_rows": 1500,
+    "cv_folds": 5,
+    "quick": false,
+    "cv": {
+      "accuracy": 0.8960000000000001,
+      "macro_f1": 0.896404754296731,
+      "roc_auc": 0.9783427944278948
+    },
+    "holdout": {
+      "accuracy": 0.8786666666666667,
+      "macro_f1": 0.8790648050243415,
+      "roc_auc_ovr": 0.9691379901734637,
+      "per_class": {
+        "0": {
+          "precision": 0.8248031496062992,
+          "recall": 0.8248031496062992,
+          "f1": 0.8248031496062992,
+          "rows": 508
+        },
+        "1": {
+          "precision": 0.9,
+          "recall": 0.8855421686746988,
+          "f1": 0.8927125506072875,
+          "rows": 498
+        },
+        "2": {
+          "precision": 0.9123505976095617,
+          "recall": 0.9271255060728745,
+          "f1": 0.9196787148594378,
+          "rows": 494
+        }
+      },
+      "confusion_matrix": [
+        [
+          419,
+          47,
+          42
+        ],
+        [
+          55,
+          441,
+          2
+        ],
+        [
+          34,
+          2,
+          458
+        ]
+      ]
+    }
+  },
+  "inputs": {
+    "ranges": {
+      "engine_displacement_l": [
+        0.9,
+        4.44
+      ],
+      "horsepower_hp": [
+        90.0,
+        550.0
+      ],
+      "torque_nm": [
+        130.0,
+        650.0
+      ],
+      "engine_cylinders": [
+        3.0,
+        10.0
+      ],
+      "battery_capacity_kwh": [
+        24.0,
+        120.0
+      ],
+      "vehicle_length_mm": [
+        3900.0,
+        5400.0
+      ],
+      "vehicle_width_mm": [
+        1650.0,
+        2050.0
+      ],
+      "vehicle_height_mm": [
+        1250.0,
+        2050.0
+      ],
+      "wheelbase_mm": [
+        2400.0,
+        3300.0
+      ],
+      "vehicle_weight_kg": [
+        1100.0,
+        2600.0
+      ],
+      "ground_clearance_mm": [
+        110.0,
+        300.0
+      ],
+      "cargo_capacity_l": [
+        150.0,
+        1000.0
+      ],
+      "acceleration_0_100_kmh_s": [
+        3.5,
+        14.0
+      ],
+      "braking_distance_m": [
+        28.0,
+        55.0
+      ],
+      "turning_radius_m": [
+        4.1,
+        7.62
+      ],
+      "tire_width_mm": [
+        150.0,
+        330.0
+      ],
+      "drag_coefficient": [
+        0.22,
+        0.42
+      ],
+      "city_fuel_efficiency_kmpl": [
+        7.0,
+        20.87
+      ],
+      "highway_fuel_efficiency_kmpl": [
+        9.0,
+        24.07
+      ],
+      "fuel_tank_capacity_l": [
+        35.0,
+        90.0
+      ]
+    },
+    "typical": {
+      "engine_displacement_l": 2.43,
+      "horsepower_hp": 294.0,
+      "torque_nm": 402.5,
+      "engine_cylinders": 6.0,
+      "battery_capacity_kwh": 68.0,
+      "vehicle_length_mm": 4622.0,
+      "vehicle_width_mm": 1824.0,
+      "vehicle_height_mm": 1530.0,
+      "wheelbase_mm": 2757.0,
+      "vehicle_weight_kg": 1605.0,
+      "ground_clearance_mm": 169.0,
+      "cargo_capacity_l": 439.0,
+      "acceleration_0_100_kmh_s": 7.56,
+      "braking_distance_m": 40.0,
+      "turning_radius_m": 5.79,
+      "tire_width_mm": 248.0,
+      "drag_coefficient": 0.31,
+      "city_fuel_efficiency_kmpl": 11.55,
+      "highway_fuel_efficiency_kmpl": 15.83,
+      "fuel_tank_capacity_l": 60.0
+    },
+    "typical_by_class": {
+      "0": {
+        "engine_displacement_l": 1.97,
+        "horsepower_hp": 230.0,
+        "torque_nm": 313.0,
+        "engine_cylinders": 5.0,
+        "battery_capacity_kwh": 64.0,
+        "vehicle_length_mm": 4513.0,
+        "vehicle_width_mm": 1782.0,
+        "vehicle_height_mm": 1558.0,
+        "wheelbase_mm": 2703.0,
+        "vehicle_weight_kg": 1507.0,
+        "ground_clearance_mm": 185.0,
+        "cargo_capacity_l": 460.0,
+        "acceleration_0_100_kmh_s": 8.63,
+        "braking_distance_m": 39.0,
+        "turning_radius_m": 5.49,
+        "tire_width_mm": 213.0,
+        "drag_coefficient": 0.31,
+        "city_fuel_efficiency_kmpl": 12.89,
+        "highway_fuel_efficiency_kmpl": 16.81,
+        "fuel_tank_capacity_l": 56.0
+      },
+      "1": {
+        "engine_displacement_l": 2.46,
+        "horsepower_hp": 282.0,
+        "torque_nm": 386.0,
+        "engine_cylinders": 6.0,
+        "battery_capacity_kwh": 59.0,
+        "vehicle_length_mm": 5052.0,
+        "vehicle_width_mm": 1972.0,
+        "vehicle_height_mm": 1611.0,
+        "wheelbase_mm": 2962.0,
+        "vehicle_weight_kg": 1950.0,
+        "ground_clearance_mm": 210.0,
+        "cargo_capacity_l": 596.0,
+        "acceleration_0_100_kmh_s": 8.41,
+        "braking_distance_m": 48.0,
+        "turning_radius_m": 6.08,
+        "tire_width_mm": 252.0,
+        "drag_coefficient": 0.35,
+        "city_fuel_efficiency_kmpl": 11.175,
+        "highway_fuel_efficiency_kmpl": 15.48,
+        "fuel_tank_capacity_l": 76.0
+      },
+      "2": {
+        "engine_displacement_l": 2.86,
+        "horsepower_hp": 380.0,
+        "torque_nm": 515.0,
+        "engine_cylinders": 8.0,
+        "battery_capacity_kwh": 89.0,
+        "vehicle_length_mm": 4433.0,
+        "vehicle_width_mm": 1763.0,
+        "vehicle_height_mm": 1412.0,
+        "wheelbase_mm": 2677.0,
+        "vehicle_weight_kg": 1452.0,
+        "ground_clearance_mm": 110.0,
+        "cargo_capacity_l": 239.0,
+        "acceleration_0_100_kmh_s": 4.65,
+        "braking_distance_m": 34.0,
+        "turning_radius_m": 5.8,
+        "tire_width_mm": 278.0,
+        "drag_coefficient": 0.28,
+        "city_fuel_efficiency_kmpl": 10.64,
+        "highway_fuel_efficiency_kmpl": 15.27,
+        "fuel_tank_capacity_l": 51.0
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+model,cv_accuracy,repeated_cv_accuracy,repeated_cv_std,cv_macro_f1,train_accuracy,best_params
+logistic_regression,0.8943,0.8934,0.0083,0.8946,0.8953,{'logisticregression__C': 0.3}
+random_forest,0.8848,0.884,0.0052,0.8854,0.9963,"{'n_estimators': 400, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 16, 'criterion': 'gini'}"
+decision_tree,0.8641,0.8606,0.009,0.8648,0.8895,"{'ccp_alpha': 0.001, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 5}"
+naive_bayes,0.8628,0.8634,0.0087,0.8625,0.8656,"StandardScaler + PCA(whiten=True), var_smoothing=1.0"
+naive_bayes_plain,0.8475,,,,,
